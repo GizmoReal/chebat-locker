@@ -1,0 +1,20 @@
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\obj\Debug\Chebat_Locker.Form1.resources
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\obj\Debug\Chebat_Locker.Properties.Resources.resources
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.csproj.GenerateResource.cache
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.csproj.CoreCompileInputs.cache
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\bin\Debug\Chebat Locker.exe.config
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\bin\Debug\Chebat Locker.exe
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\bin\Debug\Chebat Locker.pdb
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.exe
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.pdb
+C:\Users\PERFECT PC\source\repos\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\bin\Debug\Chebat Locker.exe.config
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\bin\Debug\Chebat Locker.exe
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\bin\Debug\Chebat Locker.pdb
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\obj\Debug\Chebat_Locker.Form1.resources
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\obj\Debug\Chebat_Locker.Properties.Resources.resources
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.exe
+C:\Users\Admin\Desktop\Chebat Locker\Chebat Locker\obj\Debug\Chebat Locker.pdb
