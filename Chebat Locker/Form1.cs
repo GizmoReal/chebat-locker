@@ -70,7 +70,7 @@ namespace Chebat_Locker
         }
         private void button1_Click(object sender, EventArgs e)
         {
-            if (textBox1.Text == "12344321111")
+            if (textBox1.Text == "12344321111") // код от винлокера
             {
                 Application.Exit();
             }
